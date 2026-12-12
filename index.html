@@ -1,0 +1,518 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive"><meta name="referrer" content="no-referrer">
+<meta name="description" content="星源卓镁企业整体授信风险分析：盈利与客户回款、资产质量、全集团资金、资本项目、股东及披露核查。公开资料研究版。">
+<title>星源卓镁 · 企业授信风险分析｜2026.12.12</title><style>:root {
+  color-scheme: light;
+  --bg: #f4f5f7;
+  --paper: #fff;
+  --ink: #1d1d1f;
+  --muted: #595960;
+  --line: #e2e5eb;
+  --blue: #0066cc;
+  --blue-soft: #edf5ff;
+  --red: #ad242b;
+  --red-soft: #fff1f1;
+  --amber: #885400;
+  --amber-soft: #fff5e3;
+  --green: #216742;
+  --green-soft: #eef8f1;
+  --radius: 1.65rem;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-block-start: 7.5rem; }
+body { margin: 0; color: var(--ink); background: var(--bg); font: 1rem/1.8 -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Microsoft YaHei", sans-serif; overflow-wrap: break-word; }
+a { color: var(--blue); text-underline-offset: .22em; }
+a, code { overflow-wrap: anywhere; }
+button, summary, a { -webkit-tap-highlight-color: transparent; }
+button, summary { touch-action: manipulation; cursor: pointer; }
+button { font: inherit; }
+:where(a, button, summary):focus-visible { outline: 3px solid var(--blue); outline-offset: 4px; border-radius: .25rem; }
+h1, h2, h3, h4, p, figure { margin: 0; }
+h1, h2, h3 { text-wrap: balance; }
+p, li { text-wrap: pretty; }
+h1 { font-size: clamp(2.8rem, 1.8rem + 4vw, 5.8rem); line-height: 1.06; letter-spacing: -.055em; font-weight: 650; }
+h2 { font-size: clamp(1.8rem, 1.45rem + 1.3vw, 2.65rem); line-height: 1.28; letter-spacing: -.035em; font-weight: 650; }
+h3 { font-size: 1.23rem; line-height: 1.5; letter-spacing: -.015em; }
+h4 { font-size: 1rem; }
+p + p { margin-block-start: .8rem; }
+ul, ol { padding-inline-start: 1.4rem; margin-block: .7rem 0; }
+li + li { margin-block-start: .45rem; }
+.wrap { width: min(1120px, calc(100% - 3rem)); margin-inline: auto; }
+.skip { position: fixed; top: -100px; left: 1rem; padding: .7rem 1rem; background: white; z-index: 100; }
+.skip:focus { top: 1rem; }
+.masthead { background: rgb(255 255 255 / .96); border-block-end: 1px solid var(--line); }
+.masthead-inner { display: flex; justify-content: space-between; align-items: center; gap: .8rem; min-block-size: 4.5rem; padding-block: .7rem; }
+.wordmark { font-size: 1rem; font-weight: 650; letter-spacing: -.02em; }
+.wordmark small { display: block; color: var(--muted); font-size: .8rem; font-weight: 400; letter-spacing: .05em; line-height: 1.3; }
+.button { display: inline-flex; align-items: center; justify-content: center; min-block-size: 44px; padding: .55rem 1rem; border: 1px solid var(--line); border-radius: 99px; background: white; color: var(--ink); text-decoration: none; font-size: .9rem; font-weight: 500; transition: background .18s; }
+.button:hover { background: #ececf0; }
+.button.primary { background: var(--blue); color: white; border-color: var(--blue); }
+.button.primary:hover { background: #0057ae; }
+.hero { padding-block: 4.7rem 3rem; }
+.eyebrow { font-size: .82rem; color: var(--blue); font-weight: 650; letter-spacing: .08em; margin-block-end: 1.25rem; }
+.hero-sub { font-size: clamp(1.2rem, 1rem + .7vw, 1.6rem); color: var(--muted); margin-block-start: 1.2rem; line-height: 1.55; }
+.meta { display: flex; flex-wrap: wrap; gap: .45rem 1.15rem; color: var(--muted); font-size: .85rem; margin-block-start: 1.5rem; }
+.verdict { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.7rem 2rem; margin-block-start: 2rem; display: grid; grid-template-columns: 1fr auto; gap: 1rem; align-items: center; }
+.verdict h2 { font-size: 1.65rem; margin-block: .65rem .5rem; }
+.verdict p { color: var(--muted); max-inline-size: 47rem; }
+.badge { display: inline-block; border-radius: 99px; padding: .22rem .7rem; font-size: .8rem; font-weight: 600; line-height: 1.6; background: var(--blue-soft); color: #084e92; }
+.badge.high { background: var(--red-soft); color: var(--red); }
+.badge.watch { background: var(--amber-soft); color: var(--amber); }
+.badge.good { background: var(--green-soft); color: var(--green); }
+.metrics { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .85rem; margin-block-start: 1rem; }
+.metric { padding: 1.35rem; background: var(--paper); border: 1px solid var(--line); border-radius: 1rem; }
+.metric .label { font-size: .86rem; color: var(--muted); }
+.metric .value { font-size: clamp(1.65rem, 1.35rem + .8vw, 2.1rem); font-weight: 650; letter-spacing: -.04em; font-variant-numeric: tabular-nums; line-height: 1.3; margin-block: .5rem; }
+.metric .unit { font-size: .8rem; letter-spacing: 0; font-weight: 500; }
+.metric .note { color: var(--muted); font-size: .8rem; line-height: 1.6; }
+.negative { color: var(--red); }
+.sticky-nav { position: sticky; top: 0; z-index: 10; background: rgb(245 245 247 / .98); border-block: 1px solid var(--line); }
+.sticky-nav nav { display: flex; flex-wrap: wrap; gap: .35rem .65rem; padding-block: .65rem; }
+.sticky-nav a { display: inline-flex; min-block-size: 44px; align-items: center; padding: .4rem .9rem; border-radius: 99px; text-decoration: none; font-size: .9rem; color: var(--muted); }
+.sticky-nav a:hover, .sticky-nav a[aria-current] { color: var(--blue); background: var(--blue-soft); }
+main { padding-block: .5rem 3rem; }
+section { padding-block: 3.5rem 0; }
+.section-head { margin-block-end: 1.4rem; }
+.section-head p { color: var(--muted); margin-block-start: .6rem; max-inline-size: 51rem; }
+.panel { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.8rem 2rem; }
+.panel + .panel { margin-block-start: 1rem; }
+.panel h3 + p, .panel h4 + p { margin-block-start: .6rem; }
+.two-col { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.two-col > .panel + .panel { margin-block-start: 0; }
+.callout { background: var(--amber-soft); border-inline-start: 3px solid #b77613; padding: 1rem 1.25rem; border-radius: 0 .8rem .8rem 0; margin-block: 1rem; }
+.callout.blue { background: var(--blue-soft); border-color: var(--blue); }
+.fine { color: var(--muted); font-size: .85rem; line-height: 1.7; }
+.source { white-space: nowrap; font-size: .8rem; vertical-align: super; margin-inline-start: .15rem; }
+.table-wrap { max-inline-size: 100%; overflow-x: auto; container: table / inline-size; margin-block-start: 1rem; }
+table { width: 100%; border-spacing: 0; border-collapse: separate; font-size: .9rem; font-variant-numeric: tabular-nums; }
+caption { text-align: start; color: var(--muted); font-size: .85rem; padding-block-end: .8rem; }
+th, td { text-align: end; padding: .85rem .8rem; border-block-end: 1px solid var(--line); vertical-align: top; }
+th { font-weight: 600; }
+thead th { background: #f5f5f7; position: sticky; top: 0; }
+tbody th { text-align: start; min-inline-size: 8rem; }
+thead th:first-child { text-align: start; }
+.table-note { margin-block-start: .85rem; }
+.trend { display: grid; gap: .65rem; margin-block-start: 1.1rem; }
+.bar-row { display: grid; grid-template-columns: 5.2rem minmax(0, 1fr) 5.2rem; gap: .7rem; align-items: center; font-size: .85rem; font-variant-numeric: tabular-nums; }
+.bar-track { background: #efeff3; border-radius: 99px; height: .65rem; }
+.bar-fill { display: block; background: var(--blue); height: 100%; border-radius: 99px; min-inline-size: 2px; }
+.bar-fill.red { background: #ba3843; }
+.bar-row strong { text-align: end; font-weight: 600; }
+.project { margin-block-start: 1rem; }
+.project header { display: flex; justify-content: space-between; align-items: start; gap: .8rem; margin-block-end: 1rem; }
+.project dl { display: grid; grid-template-columns: 7rem minmax(0, 1fr); gap: .6rem 1rem; margin: 0; font-size: .94rem; }
+dt { color: var(--muted); }
+dd { margin: 0; }
+.flow { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .65rem; margin-block: 1.1rem; }
+.flow > div { background: #f5f5f7; border-radius: .8rem; padding: .9rem; font-size: .85rem; }
+.flow strong { display: block; font-size: 1.2rem; font-variant-numeric: tabular-nums; margin-block: .35rem; }
+.risk-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.risk { background: white; border: 1px solid var(--line); border-radius: 1rem; padding: 1.4rem; }
+.risk h3 { margin-block: .65rem .6rem; }
+.risk p { font-size: .94rem; }
+.risk .action { margin-block-start: .85rem; padding-block-start: .85rem; border-block-start: 1px solid var(--line); color: var(--muted); font-size: .88rem; }
+.steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin-block-start: 1rem; }
+.step { padding: 1.2rem; border: 1px solid var(--line); border-radius: 1rem; background: white; }
+.step h3 { margin-block-end: .7rem; }
+.step ul { font-size: .92rem; }
+details { border-block-start: 1px solid var(--line); padding-block: .8rem; }
+details:first-child { border-block-start: 0; }
+summary { min-block-size: 44px; padding-block: .4rem; font-weight: 550; }
+.detail-body { padding-block: .5rem .8rem; }
+.review-list { display: grid; gap: .7rem; margin-block: 1rem; }
+.review-item { display: flex; gap: .8rem; justify-content: space-between; align-items: start; border-block-end: 1px solid var(--line); padding-block: .5rem 1rem; }
+.review-item p { font-size: .88rem; color: var(--muted); }
+.source-list { padding-inline-start: 1.5rem; }
+.source-list li { padding-block: .6rem; font-size: .9rem; }
+.source-list a { font-weight: 550; }
+.source-list small { display: block; font-size: .83rem; color: var(--muted); margin-block-start: .2rem; }
+.source-list li:target { background: var(--blue-soft); border-radius: .5rem; }
+footer { border-block-start: 1px solid var(--line); padding-block: 2rem 3rem; color: var(--muted); font-size: .83rem; }
+footer p { max-inline-size: 58rem; }
+.footer-row { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: space-between; margin-block-end: 1rem; }
+@container table (width < 600px) {
+  .stacked, .stacked tbody, .stacked tr, .stacked th, .stacked td { display: block; }
+  .stacked caption { display: block; width: 100%; text-align: start; }
+  .stacked thead { display: none; }
+  .stacked tr { border: 1px solid var(--line); border-radius: .85rem; margin-block-end: .8rem; padding: .5rem .85rem; }
+  .stacked tbody th { background: #f5f5f7; border-radius: .4rem; min-inline-size: 0; padding: .6rem; margin-block: .2rem .35rem; }
+  .stacked td { display: flex; justify-content: space-between; gap: .8rem; padding: .55rem .2rem; }
+  .stacked td::before { content: attr(data-label) ": "; text-align: start; color: var(--muted); }
+  .stacked td:last-child { border: 0; }
+}
+@media (max-width: 720px) {
+  .wrap { width: calc(100% - 2rem); }
+  .hero { padding-block: 3rem 2rem; }
+  .verdict { grid-template-columns: 1fr; padding: 1.3rem; }
+  .verdict .button { justify-self: start; }
+  .metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; }
+  .metric { padding: 1rem; }
+  .metric .value { font-size: 1.65rem; }
+  .panel { padding: 1.3rem; }
+  .two-col, .risk-grid, .steps { grid-template-columns: 1fr; }
+  .sticky-nav .wrap { width: calc(100% - 1.2rem); }
+  .sticky-nav nav { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .1rem; }
+  .sticky-nav a { padding-inline: .25rem; justify-content: center; font-size: .85rem; }
+  table, .risk p { font-size: 1rem; }
+  .project header { display: block; }
+  .project header .badge { margin-block-start: .5rem; }
+  .project dl { grid-template-columns: 5.2rem minmax(0, 1fr); gap: .6rem .7rem; }
+  .flow { grid-template-columns: 1fr; }
+  .flow > div { display: grid; grid-template-columns: 1fr 1fr; align-items: center; }
+  .flow strong { text-align: end; }
+  .flow p { grid-column: 1 / -1; }
+  .review-item { display: block; }
+  .review-item .badge { margin-block-start: .5rem; }
+  section { padding-block-start: 2.6rem; }
+  .bar-row { grid-template-columns: 4.6rem minmax(0, 1fr) 4.9rem; gap: .5rem; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition: none !important; animation: none !important; } }
+@media print {
+  body { background: white; color: black; font-size: 10pt; }
+  .wrap { width: 100%; }
+  .masthead, .sticky-nav, .no-print, .skip { display: none !important; }
+  .hero { padding-block: 0 1rem; }
+  h1 { font-size: 30pt; }
+  h2 { font-size: 19pt; }
+  h3 { font-size: 12pt; }
+  section { padding-block-start: 1.5rem; }
+  .panel, .risk, .metric, .verdict, .step { border: 1px solid #bbb; border-radius: .4rem; padding: 1rem; break-inside: avoid; }
+  .risk-grid, .two-col { grid-template-columns: 1fr; }
+  .source { vertical-align: baseline; }
+  a { color: black; }
+  .table-wrap { overflow: visible; }
+  details { display: block; }
+  details > .detail-body { display: block !important; }
+  .source-list { font-size: 9pt; }
+  footer { padding-block-end: 0; }
+  @page { margin: 15mm; }
+}
+
+/* Expanded research edition: graphite cover, quiet reading surfaces. */
+[hidden] { display: none !important; }
+body { background: var(--bg); -webkit-font-smoothing: antialiased; }
+.wrap { width: min(1184px, calc(100% - 4rem)); }
+.masthead { border: 0; background: var(--bg); }
+.masthead-inner { min-block-size: 5.5rem; }
+.wordmark { font-size: .94rem; letter-spacing: .02em; }
+.wordmark small { font-size: .62rem; letter-spacing: .16em; margin-block-start: .2rem; }
+.button { padding-inline: 1.2rem; border-color: #d9dde5; font-weight: 550; gap: 1rem; }
+.button.primary { background: #0071e3; border-color: #0071e3; }
+.button.primary:hover { background: #0077ed; }
+.hero { position: relative; padding: 2.1rem 2.8rem 1.4rem; color: #f5f6fa; background: radial-gradient(ellipse at 85% 8%, #25394e 0, transparent 55%), linear-gradient(140deg, #1d232c, #10141c 70%); border-radius: 2.2rem; box-shadow: 0 24px 55px -30px #19253970; margin-block: .25rem 2rem; }
+.hero-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .7rem; border-block-end: 1px solid #ffffff20; padding-block-end: 1.3rem; }
+.hero .eyebrow { margin: 0; color: #a6c8ef; font-size: .68rem; letter-spacing: .16em; }
+.edition { color: #b8c2d0; font-size: .75rem; letter-spacing: .04em; }
+.hero-layout { display: grid; grid-template-columns: 1.25fr 1fr; gap: 3.5rem; align-items: center; padding-block: 3.3rem 3rem; }
+.hero-kicker { font-size: .9rem; color: #b6c2d2; margin-block-end: 1.1rem; }
+h1 { font-size: clamp(2.4rem, 1.7rem + 2vw, 3.8rem); letter-spacing: -.045em; font-weight: 650; line-height: 1.14; }
+h1 span { display: block; margin-block-start: 1.1rem; font-size: .9em; font-weight: 500; color: #d2d9e3; line-height: 1.3; }
+.hero-sub { font-size: 1rem; color: #b9c3d2; line-height: 1.9; margin-block-start: 1.2rem; }
+.hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .8rem 1.3rem; margin-block-start: 1.7rem; }
+.hero-link { color: #d7e8fe; font-size: .88rem; text-decoration: none; display: inline-flex; gap: .6rem; min-block-size: 44px; align-items: center; }
+.hero a:focus-visible { outline-color: #b9d9ff; }
+.hero-brief { background: linear-gradient(135deg, #ffffff14, #ffffff05); border: 1px solid #ffffff25; padding: 1.8rem; border-radius: 1.6rem; }
+.hero-brief .badge { background: #f6cd7a1c; color: #ffdd9d; border: 1px solid #f6cd7a45; }
+.hero-brief h2 { font-size: clamp(1.4rem, 1.15rem + .7vw, 1.9rem); line-height: 1.5; margin-block: .9rem .75rem; letter-spacing: -.035em; }
+.hero-brief p { color: #bdc8d8; font-size: .9rem; }
+.hero-brief > a { display: flex; justify-content: space-between; color: #afd3ff; text-decoration: none; font-size: .85rem; padding-block-start: 1rem; margin-block-start: 1rem; border-block-start: 1px solid #ffffff20; min-block-size: 44px; }
+.brief-meta { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-block-start: 1.3rem; font-size: .7rem; color: #a9b7ca; }
+.brief-meta strong { display: block; color: #e6edf7; font-size: .85rem; letter-spacing: .03em; font-weight: 500; margin-block-start: .25rem; }
+.metrics { gap: 0; margin: 0; border-block-start: 1px solid #ffffff25; }
+.metric { background: transparent; border: 0; border-radius: 0; padding: 1.5rem 1.1rem .9rem; min-inline-size: 0; }
+.metric:first-child { padding-inline-start: 0; }
+.metric:last-child { padding-inline-end: 0; }
+.metric + .metric { border-inline-start: 1px solid #ffffff1a; }
+.metric .label, .metric .note { color: #b9c3d2; }
+.metric .value { color: #f5f7fa; font-size: clamp(1.3rem, .95rem + .85vw, 1.85rem); letter-spacing: -.04em; margin-block: .65rem .3rem; }
+.metric .value.negative { color: #ffabb1; }
+.metric .unit { font-size: .65rem; white-space: nowrap; }
+.hero .source { color: #afd3ff; }
+.hero-disclaimer { color: #a9b7c9; font-size: .7rem; line-height: 1.8; padding-block-start: .8rem; }
+.sticky-nav { border: 0; background: #f4f5f7f2; -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px); box-shadow: 0 1px 0 #dfe3e9; }
+.nav-inner { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+.nav-name { font-size: .92rem; font-weight: 600; white-space: nowrap; }
+.nav-name small { margin-inline-start: .6rem; font-size: .72rem; font-weight: 400; color: var(--muted); }
+.sticky-nav nav { gap: .25rem; }
+.sticky-nav a { font-size: .8rem; border-radius: .7rem; padding-inline: .9rem; }
+.sticky-nav a[aria-current] { color: var(--ink); background: white; box-shadow: 0 2px 8px #23334b0d; font-weight: 650; text-decoration: underline; text-underline-offset: .5rem; text-decoration-color: #0071e3; }
+.reading-progress { block-size: 2px; background: #e4e7ec; }
+.reading-progress span { display: block; background: #0071e3; block-size: 100%; transform-origin: left; transform: scaleX(0); }
+section { padding-block-start: 5rem; }
+.section-head { margin-block-end: 1.7rem; }
+.section-kicker { color: #53647d !important; font-size: .68rem; font-weight: 600; letter-spacing: .14em; margin-block-end: .8rem; }
+.section-head h2 { font-size: clamp(1.6rem, 1.25rem + 1.2vw, 2.5rem); line-height: 1.4; }
+.section-head > p:last-child { font-size: .94rem; line-height: 1.9; max-inline-size: 51rem; }
+.panel { border-color: #e4e7ed; padding: 2rem; box-shadow: 0 4px 20px -14px #25324b16; }
+.panel h3 { font-size: 1.2rem; }
+.panel p { font-size: .95rem; line-height: 1.95; }
+.panel-label { color: #586a83; font-size: .7rem !important; letter-spacing: .06em; margin-block-end: .5rem; font-weight: 600; }
+.evidence-grid { margin-block: 1rem; }
+.decision-strip { border-radius: 1.3rem; padding: 1.6rem 1.8rem; margin-block: 1rem; display: grid; grid-template-columns: 7.4rem 1fr; gap: 1.3rem; border: 1px solid #cfdff4; background: #eaf1fb; }
+.strip-label { font-size: .8rem; color: #254f82; font-weight: 600; }
+.decision-strip p { font-size: .93rem; color: #344d6c; }
+.callout { border-radius: .9rem; border-inline-start-width: 2px; }
+.risk-toolbar { display: flex; align-items: center; justify-content: space-between; gap: .8rem; margin-block: 1.5rem; flex-wrap: wrap; }
+.filter-group { display: flex; flex-wrap: wrap; gap: .35rem; padding: .3rem; border: 1px solid #dce1e9; border-radius: 1rem; background: #e9ecf1; }
+.filter-group button { min-block-size: 44px; border: 1px solid transparent; background: transparent; color: #535e6d; font-size: .85rem; padding: .5rem .9rem; border-radius: .75rem; transition: background .18s, color .18s; }
+.filter-group button[aria-pressed="true"] { background: white; color: #1d2735; box-shadow: 0 2px 5px #22344d18; font-weight: 650; border-color: #d2d9e4; }
+#risk-count { color: #5b687b; font-size: .8rem; }
+.risk-grid { gap: 1rem; }
+.risk { border-radius: 1.5rem; padding: 1.7rem 1.8rem 1rem; border: 1px solid #e0e5ed; box-shadow: 0 4px 20px -12px #20324a18; }
+.risk-top { display: flex; justify-content: space-between; align-items: center; gap: .7rem; }
+.risk-number { color: #6e7a8c; font-size: .8rem; font-variant-numeric: tabular-nums; letter-spacing: .04em; }
+.risk h3 { font-size: 1.15rem; line-height: 1.6; margin-block: 1.1rem .7rem; }
+.risk > p { color: #485467; font-size: .92rem; line-height: 1.95; }
+.risk details { margin-block-start: 1rem; }
+.risk summary { color: #265b98; font-size: .83rem; font-weight: 500; }
+.risk .detail-body p { font-size: .86rem; color: #586477; }
+.risk .action { padding-block-start: .65rem; border: 0; }
+.risk-footnote { margin-block-start: 1rem; }
+.badge { font-size: .7rem; padding: .25rem .65rem; border: 1px solid #cadcf1; }
+.badge.high { border-color: #f1d4d7; background: #fff3f4; color: #9b323e; }
+.badge.watch { border-color: #eadbbd; background: #fff7e9; color: #81561a; }
+.steps { counter-reset: credit-step; }
+.step { border-radius: 1.4rem; padding: 1.6rem; }
+.step::before { counter-increment: credit-step; content: "0" counter(credit-step); display: inline-block; font-size: .75rem; color: #61728c; margin-block-end: 1rem; }
+.step h3 { font-size: 1.12rem; }
+.step ul { font-size: .9rem; }
+.flow > div { background: #f0f3f8; padding: 1.2rem; border-radius: 1rem; }
+.flow strong { font-size: 1.15rem; }
+summary { list-style-position: outside; padding-inline: .2rem; }
+summary::marker { color: #6b7e96; font-size: .8em; }
+details[open] summary { margin-block-end: .3rem; }
+.group-panel { margin-block-end: 1rem; }
+.source-list li { border-block-end: 1px solid #edf0f4; }
+.source-list li:last-child { border: 0; }
+.source-list a { font-size: .9rem; }
+footer { margin-block-start: 2rem; padding-block: 2.5rem 3.5rem; }
+@media (max-width: 960px) {
+  .hero { padding: 1.8rem 2rem 1.3rem; }
+  .hero-layout { gap: 2rem; }
+  .hero-brief { padding: 1.3rem; }
+  .nav-name { display: none; }
+  .sticky-nav nav { width: 100%; justify-content: space-between; }
+  .metric { padding-inline: .8rem; }
+}
+@media (max-width: 720px) {
+  .wrap { width: calc(100% - 2rem); }
+  .masthead-inner { min-block-size: 4.5rem; }
+  .masthead .button { font-size: .72rem; padding-inline: .8rem; }
+  .wordmark { font-size: .82rem; }
+  .wordmark small { font-size: .5rem; }
+  .hero { width: calc(100% - 1.2rem); padding: 1.4rem 1.2rem 1.1rem; border-radius: 1.7rem; margin-block: .1rem 1.2rem; }
+  .hero-top { padding-block-end: 1rem; }
+  .hero .eyebrow { font-size: .57rem; letter-spacing: .1em; }
+  .edition { font-size: .63rem; }
+  .hero-layout { grid-template-columns: 1fr; gap: 2rem; padding-block: 2.1rem 1.6rem; }
+  h1 { font-size: clamp(2.3rem, 1.6rem + 3vw, 3.2rem); }
+  h1 span { margin-block-start: 1rem; }
+  .hero-sub { font-size: .9rem; }
+  .hero-kicker { font-size: .8rem; }
+  .hero-brief { border-radius: 1.2rem; padding: 1.3rem; }
+  .hero-brief h2 { font-size: 1.45rem; }
+  .hero-brief p { font-size: .88rem; }
+  .hero .metrics { grid-template-columns: 1fr 1fr; gap: 0; }
+  .hero .metric { padding: 1rem .7rem; border: 0; }
+  .hero .metric:nth-child(odd) { padding-inline-start: 0; }
+  .hero .metric:nth-child(even) { border-inline-start: 1px solid #ffffff1a; }
+  .hero .metric:nth-child(n+3) { border-block-start: 1px solid #ffffff1a; }
+  .hero .metric .label { font-size: .7rem; }
+  .hero .metric .value { font-size: clamp(1.15rem, 1rem + .7vw, 1.5rem); }
+  .hero .metric .note { font-size: .65rem; }
+  .hero-disclaimer { font-size: .62rem; }
+  .nav-inner { width: calc(100% - .8rem); }
+  .sticky-nav nav { display: grid; grid-template-columns: repeat(5, minmax(0,1fr)); gap: .1rem; padding-block: .5rem; }
+  .sticky-nav a { padding-inline: .1rem; font-size: .72rem; border-radius: .6rem; white-space: normal; text-align: center; }
+  section { padding-block-start: 3rem; }
+  .section-head { margin-block-end: 1.25rem; }
+  .section-head h2 { font-size: 1.65rem; }
+  .section-head > p:last-child { font-size: .9rem; }
+  .section-kicker { font-size: .6rem !important; }
+  .panel, .risk { padding: 1.35rem; border-radius: 1.25rem; }
+  .panel p, .risk > p { font-size: .96rem; }
+  .risk { padding-block-end: .8rem; }
+  .decision-strip { grid-template-columns: 1fr; gap: .6rem; padding: 1.3rem; }
+  .filter-group { width: 100%; gap: .2rem; border-radius: .9rem; }
+  .filter-group button { flex: 1 1 auto; padding-inline: .6rem; font-size: .78rem; }
+  .project dl { grid-template-columns: 1fr; gap: .2rem; }
+  .project dt { font-size: .76rem; color: #5d6f89; padding-block-start: .7rem; }
+  .project dd { font-size: .94rem; }
+  .risk-top { gap: .4rem; }
+  .risk .badge { font-size: .66rem; }
+  .flow > div { padding: 1rem; }
+  .flow strong { font-size: 1rem; }
+}
+@media (forced-colors: active) {
+  .sticky-nav a[aria-current], .filter-group button[aria-pressed="true"] { outline: 2px solid Highlight; }
+  .badge, .hero-brief, .metric { border: 1px solid CanvasText; }
+}
+@media print {
+  .hero { color: black; background: white; box-shadow: none; padding: 0; margin: 0; }
+  .hero-layout { grid-template-columns: 1fr; gap: 1rem; padding-block: 1rem; }
+  .hero-top, .hero-actions, .hero-brief > a { display: none; }
+  h1 span { font-size: 17pt; color: black; }
+  .hero-brief, .metric { background: white; border: 1px solid #bbb; }
+  .hero p, .hero .value, .hero .note, .hero .label, .hero h2, .brief-meta strong, .hero .source { color: black !important; }
+  .metrics { grid-template-columns: repeat(2,1fr); }
+  .risk[hidden] { display: block !important; }
+  .wrap { width: 100%; }
+  section { padding-block-start: 1.5rem; }
+  .panel, .risk, .step { box-shadow: none; border-color: #bbb; padding: 1rem; border-radius: .4rem; }
+  .decision-strip { display: block; }
+  .risk-grid, .two-col, .steps { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 720px) { .filter-group { display: grid; grid-template-columns: repeat(6, minmax(0,1fr)); } .filter-group button { grid-column: span 2; } .filter-group button:nth-child(n+4) { grid-column: span 3; } }
+</style></head><body><a class="skip" href="#report-title">跳至报告正文</a>
+<header class="masthead"><div class="wrap masthead-inner"><div class="wordmark">企业授信研究<small>PUBLIC CREDIT RESEARCH</small></div><button class="button no-print" type="button" id="print-report">打印 / 存为 PDF</button></div></header>
+<header class="hero wrap">
+  <div class="hero-top"><p class="eyebrow">CREDIT RESEARCH · 301398.SZ</p><span class="edition">公开资料版 / 02</span></div>
+  <div class="hero-layout"><div class="hero-title"><p class="hero-kicker">企业整体授信风险分析</p><h1 id="report-title" tabindex="-1">星源卓镁<span>增长之后，<br>现金如何回来。</span></h1><p class="hero-sub">看盈利的来源，也看回款的质量。<br>从原有产能、客户和资产，穿透到集团资金与资本承诺。</p><div class="hero-actions"><a class="button primary" href="#overview">阅读决策摘要 <span aria-hidden="true">↗</span></a><a class="hero-link" href="#risks">浏览全景风险 <span aria-hidden="true">→</span></a></div></div>
+  <aside class="hero-brief"><span class="badge watch">研究判断 · 审慎评估</span><h2>先验证现金闭环，<br>再决定新增敞口。</h2><p>三季度减亏是改善信号；经营净现金、原有项目效益与新增应收占用仍需验证。现有公开资料不足以批准新增授信或确定额度。</p><div class="brief-meta"><span>检索更新<strong>2026.12.12</strong></span><span>最新财务基准<strong>2026.09.30</strong></span></div><a href="#conditions">进入贷前核查 <span aria-hidden="true">↗</span></a></aside></div>
+  <div class="metrics">
+    <div class="metric"><p class="label">前三季归母净利润</p><p class="value negative">−7,647.94<span class="unit"> 万元</span></p><p class="note">扣非归母 −7,828.80万元<a class="source" href="#s3">[3]</a></p></div>
+    <div class="metric"><p class="label">前三季经营现金流</p><p class="value negative">−7,634.46<span class="unit"> 万元</span></p><p class="note">经营活动尚未净造血<a class="source" href="#s3">[3]</a></p></div>
+    <div class="metric"><p class="label">Q3应收类资产增量</p><p class="value">+9,515.20<span class="unit"> 万元</span></p><p class="note">四类净值之和较半年末增加<a class="source" href="#s2">[2]</a><a class="source" href="#s3">[3]</a></p></div>
+    <div class="metric"><p class="label">9月末资产负债率</p><p class="value">53.32<span class="unit"> %</span></p><p class="note">2025年末为39.12%<a class="source" href="#s3">[3]</a></p></div>
+  </div>
+  <p class="hero-disclaimer">银行内部评审参考 · 2026年中期及季度财务未经审计 · 三角色AI交叉复核，非真人审计或银行审批</p>
+</header>
+<div class="sticky-nav"><div class="wrap nav-inner"><span class="nav-name">星源卓镁 <small>授信研究</small></span><nav aria-label="报告目录"><a href="#overview" aria-current="location">决策摘要</a><a href="#risks">全景风险</a><a href="#financial">财务证据</a><a href="#projects">集团项目</a><a href="#conditions">授信条件</a></nav></div><div class="reading-progress" aria-hidden="true"><span id="reading-progress"></span></div></div>
+<main class="wrap">
+<section id="overview">
+  <div class="section-head"><p class="section-kicker">01 / DECISION BRIEF</p><h2>业务在增长，偿债基础仍需验证。</h2><p>判断的关键不是上市身份或项目规模，而是经营现金、项目回收与到期债务能否匹配。</p></div>
+  <div class="two-col">
+    <div class="panel"><h3>主体与经营基础</h3><p>宁波星源卓镁技术股份有限公司主要从事镁合金、铝合金精密压铸产品及配套模具的研发、生产和销售，汽车零部件是主要应用领域。扩产、产品升级与客户定点为业务提供机会，同时提高前期投入和量产爬坡要求。<a class="source" href="#s1">[1]</a><a class="source" href="#s6">[6]</a></p><p>2026年前三季度收入4.51亿元，同比增长54.30%；第三季度收入环比增长47.58%、归母亏损幅度收窄87.47%。这是经营改善的正向信息，尚不足以证明已恢复稳定的第一还款来源。<a class="source" href="#s2">[2]</a><a class="source" href="#s3">[3]</a><a class="source" href="#s4">[4]</a></p></div>
+    <div class="panel"><h3>审批应优先解决的四件事</h3><ol><li>经营恢复能否转化为持续回款，而不只是收入或账面减亏。</li><li>现金和理财中，多少真正可用于一般债务偿付。</li><li>原有及新建项目能否产生现金，剩余刚性支出是否有可靠资金覆盖。</li><li>集团授信、境外担保与资产负担，是否已按合同穿透并去重。</li></ol></div>
+  </div>
+  <div class="decision-strip"><span class="strip-label">本轮新增洞察</span><p><strong>风险主线应扩大到原有产能、客户回款与集团资金。</strong>原IPO生产项目半年效益为负；一季度前五客户占66.57%；三季度应收类资产增加9,515.20万元。泰国与奉化属于其中的资本承诺与资产回收专项。<a class="source" href="#s2">[2]</a><a class="source" href="#s3">[3]</a><a class="source" href="#s6">[6]</a></p></div>
+  <div class="panel"><h3>外部评级与支持因素的边界</h3><p>本次检索所见，中证鹏元于2026年9月8日关注半年亏损，并维持主体A+、主体展望稳定，“卓镁转债”A+。此为当日第三方评级，不是本行内部评级，也不保证偿付。后续未检出调级文件，不代表已证明没有变化。<a class="source" href="#s5">[5]</a></p><p>汽车轻量化需求、客户项目定点、已形成的制造能力和融资渠道可作为支持因素；定点不等于最低采购承诺，股东会授权不等于银行承诺放款，股东背景不等于可执行的资金支持。</p></div>
+</section>
+
+<section id="risks"><div class="section-head"><p class="section-kicker">02 / RISK LANDSCAPE</p><h2>从整个企业看风险。</h2><p>已查证据、传导机制与反证一起看。优先级表示对授信判断的影响，不是违约概率或监管分类。</p></div><div class="risk-toolbar no-print" hidden id="risk-toolbar"><div class="filter-group" role="group" aria-label="筛选风险类别"><button type="button" data-filter="all" aria-pressed="true">全部风险</button><button type="button" data-filter="financial" aria-pressed="false">财务偿债</button><button type="button" data-filter="operations" aria-pressed="false">经营市场</button><button type="button" data-filter="projects" aria-pressed="false">项目集团</button><button type="button" data-filter="governance" aria-pressed="false">治理合规</button></div><p id="risk-count" role="status">显示全部12项</p></div><div class="risk-grid"><article class="risk" data-category="financial"><div class="risk-top"><span class="risk-number">01</span><span class="badge high">高优先级 · 经营现金</span></div><h3>减亏之后，现金仍未转正</h3><p>Q3毛利率恢复至15.24%，但经营现金净流出4,229.62万元，是Q2的2.92倍。<a class="source" href="#s2">[2]</a><a class="source" href="#s3">[3]</a><a class="source" href="#s4">[4]</a></p><details><summary>证据边界与核查动作</summary><div class="detail-body"><p>减亏是正向信息；单季收付款时点和票据结算也会影响现金，不能据此认定客户违约。</p><p class="action"><strong>核查：</strong>按客户、产品、基地核对订单—收入—应收—现金，并验证13周最低可用现金。</p></div></details></article><article class="risk" data-category="financial"><div class="risk-top"><span class="risk-number">02</span><span class="badge high">高优先级 · 回款占用</span></div><h3>增长沉淀为9,515万元新增应收类资产</h3><p>Q3末应收账款、票据、应收款项融资及合同资产净额合计33,630.17万元，较H1增9,515.20万元。<a class="source" href="#s2">[2]</a><a class="source" href="#s3">[3]</a><a class="source" href="#s15">[15]</a></p><details><summary>证据边界与核查动作</summary><div class="detail-body"><p>Q3销售收现同比仍增44.16%；H1一年以上应收增32.79%，但长账龄不等于逾期。</p><p class="action"><strong>核查：</strong>优先抽查新增6,281.92万元应收账款、新增2,906.01万元应收款项融资及期后到账。</p></div></details></article><article class="risk" data-category="operations"><div class="risk-top"><span class="risk-number">03</span><span class="badge high">高优先级 · 客户结构</span></div><h3>新客户放量，Q1客户集中度较高</h3><p>2026Q1客户A占34.03%、前五占66.57%；2025全年前五为59.83%。原部分核心客户因车型销量下降减少采购。<a class="source" href="#s6">[6]</a></p><details><summary>证据边界与核查动作</summary><div class="detail-body"><p>新项目量产支持收入；Q1和全年期间不同，不能将Q1比例外推为9月或当前比例，匿名客户不擅自对应具体车企。</p><p class="action"><strong>核查：</strong>穿透客户集团、车型和专用产能，核最低采购义务、年降、质量索赔、毛利及真实信用期。</p></div></details></article><article class="risk" data-category="operations"><div class="risk-top"><span class="risk-number">04</span><span class="badge high">高优先级 · 产品利润</span></div><h3>模具贡献退潮，镁件增收却毛亏</h3><p>2025收入增量98.04%来自模具；2026H1模具收入同比降98.24%，镁件毛亏2,956.68万元、毛利率−14.41%。<a class="source" href="#s1">[1]</a><a class="source" href="#s2">[2]</a><a class="source" href="#s3">[3]</a></p><details><summary>证据边界与核查动作</summary><div class="detail-body"><p>模具验收有时点波动；Q3集团毛利已改善，尚无Q3分产品毛利，不能延用半年负毛利作当前事实。</p><p class="action"><strong>核查：</strong>按产品拆价格、良率、人工、制造费用、折旧及验收；新订单需扣年降后重算现金毛利。</p></div></details></article><article class="risk" data-category="projects"><div class="risk-top"><span class="risk-number">05</span><span class="badge high">高优先级 · 原有项目</span></div><h3>已结项的IPO项目也未达效益预期</h3><p>原“高强镁合金精密压铸件生产项目”累计募资投入31,078.35万元，H1实现效益−2,436.30万元、未达预计效益。<a class="source" href="#s2">[2]</a></p><details><summary>证据边界与核查动作</summary><div class="detail-body"><p>项目历史累计效益仍为正；本期效益沿用公司披露口径，不等同独立净利润，也不能在集团亏损外再加一次。</p><p class="action"><strong>核查：</strong>分开原有与新产线的效益、良率和成本归集，查恢复计划是否覆盖原有产能。</p></div></details></article><article class="risk" data-category="financial"><div class="risk-top"><span class="risk-number">06</span><span class="badge high">高优先级 · 资金与债务</span></div><h3>账面资金不能直接覆盖到期债务</h3><p>9月末现金加交易性金融资产27,991.12万元，低于短借加应付票据40,800.36万元，覆盖约0.69倍，尚未扣用途约束。<a class="source" href="#s2">[2]</a><a class="source" href="#s3">[3]</a><a class="source" href="#s9">[9]</a><a class="source" href="#s10">[10]</a></p><details><summary>证据边界与核查动作</summary><div class="detail-body"><p>这不是完整流动性缺口；票据保证金、赎回及募集用途、实际提款和跨主体调拨仍需核对。</p><p class="action"><strong>核查：</strong>逐账户确认自由资金；逐笔核债务、票据追索、到期和已承诺可提款额度，申请额度不得作现金。</p></div></details></article><article class="risk" data-category="financial"><div class="risk-top"><span class="risk-number">07</span><span class="badge watch">中高优先级 · 资产质量</span></div><h3>只看期末余额，会低估存货减值消耗</h3><p>前三季计提存货跌价2,016.20万元、核销/转销1,844.33万元，期末准备仅净增171.87万元。<a class="source" href="#s1">[1]</a><a class="source" href="#s2">[2]</a><a class="source" href="#s3">[3]</a><a class="source" href="#s15">[15]</a></p><details><summary>证据边界与核查动作</summary><div class="detail-body"><p>Q3存货原值较H1下降351.74万元；转销可能来自出售、领用或报废，不能全称新增亏损或全部报废。</p><p class="action"><strong>核查：</strong>逐批追溯准备消耗、售价及现金回收；核在产品订单与模具合同资产的验收收款条件。</p></div></details></article><article class="risk" data-category="projects"><div class="risk-top"><span class="risk-number">08</span><span class="badge high">高优先级 · 资本承诺</span></div><h3>多项目支付与境外责任需要同表对账</h3><p>前三季购建长期资产付现4.50亿元。奉化一期、二期、新项目及泰国的预算、投入、保证责任存在不同口径与时点。<a class="source" href="#s2">[2]</a><a class="source" href="#s3">[3]</a><a class="source" href="#s7">[7]</a><a class="source" href="#s8">[8]</a><a class="source" href="#s11">[11]</a><a class="source" href="#s24">[24]</a></p><details><summary>证据边界与核查动作</summary><div class="detail-body"><p>主要项目已有披露；尚未证实挪用资金或违法遗漏。新旧泰国1亿元担保授权不能简单加成2亿元。</p><p class="action"><strong>核查：</strong>以立项代码及地块去重，核已付未付、不可撤销承诺、合同担保、当前权属与境外可执行性。</p></div></details></article><article class="risk" data-category="operations"><div class="risk-top"><span class="risk-number">09</span><span class="badge watch">中高优先级 · 汇率与贸易</span></div><h3>汇兑已影响利润，套保执行仍未知</h3><p>H1汇兑净损失443.53万元，去年同期为收益224.75万元；已有1.5亿元拟套保安排，但不能证明已执行。<a class="source" href="#s2">[2]</a><a class="source" href="#s6">[6]</a><a class="source" href="#s26">[26]</a></p><details><summary>证据边界与核查动作</summary><div class="detail-body"><p>Q1直接美国收入占主营5.14%，不是全部收入暴露美国关税；也不能沿用旧公告税率作为当前适用税率。</p><p class="action"><strong>核查：</strong>取实际套保持仓、币种净敞口、保证金；按HS、原产地、报关国及贸易条款核税费与传导。</p></div></details></article><article class="risk" data-category="governance"><div class="risk-top"><span class="risk-number">10</span><span class="badge watch">中高优先级 · 股东与支持</span></div><h3>股东资金需求不能转化为公司增信</h3><p>控股股东9月公告普通股减持后由60.41%至58.91%；11月又披露减持51万张转债。另有员工平台拟减持计划。<a class="source" href="#s27">[27]</a><a class="source" href="#s28">[28]</a><a class="source" href="#s29">[29]</a></p><details><summary>证据边界与核查动作</summary><div class="detail-body"><p>控制权未因此改变；出售收入属于股东，既非公司新增资金，也不是公司偿还转债。减持不证明资金链断裂。</p><p class="action"><strong>核查：</strong>询证股东外部债务、质押、担保及实际支持承诺；区分计划和执行，分开普通股与转债比例。</p></div></details></article><article class="risk" data-category="financial"><div class="risk-top"><span class="risk-number">11</span><span class="badge watch">中高优先级 · 理财与税项</span></div><h3>理财和税项资产的实现条件仍待核实</h3><p>半年报委托理财概况列信托余额2,000万元；9月其他流动资产7,435.88万元，增加主要涉及留抵税。净递延税资产另为3,453.60万元。<a class="source" href="#s2">[2]</a><a class="source" href="#s3">[3]</a><a class="source" href="#s18">[18]</a></p><details><summary>证据边界与核查动作</summary><div class="detail-body"><p>未有信托逾期证据。留抵税与非流动DTA性质不同，不能相加扣减流动资产，也不直接认定应减记。</p><p class="action"><strong>核查：</strong>查理财底层、估值、赎回到账及最新余额；按纳税主体核抵扣/退税、亏损期限及未来应税利润。</p></div></details></article><article class="risk" data-category="governance"><div class="risk-top"><span class="risk-number">12</span><span class="badge watch">中高优先级 · 完整性与合规</span></div><h3>披露对账差异需要书面解释</h3><p>2025年报详细附注列新增贸易子公司，概括栏却列合并范围无变化；H1关联方名单与年报亦存在差异。<a class="source" href="#s1">[1]</a><a class="source" href="#s2">[2]</a><a class="source" href="#s30">[30]</a></p><details><summary>证据边界与核查动作</summary><div class="detail-body"><p>2025财报及财报内控审计为标准无保留；差异不足以认定造假或占款。司法与境外登记未完成全量独立核验。</p><p class="action"><strong>核查：</strong>取得完整实体/关联方树、流水及财务负责人和审计师解释；补最新征信、司法、环保安全、权属与当地登记。</p></div></details></article></div><p class="fine risk-footnote">默认呈现全部风险。下方覆盖记录还列出没有取得独立证明的领域；未检出事件不代表已排除风险。</p></section>
+
+<section id="financial">
+  <div class="section-head"><p class="section-kicker">03 / FINANCIAL EVIDENCE</p><h2>盈利改善，需要现金流确认。</h2><p>金额统一为人民币万元。全年、累计和单季分开展示；未将季报年化，也未用亏损期“现金流/净利润”给出盈利质量好坏评分。</p></div>
+  <div class="panel"><h3>过去三年：收入增长，盈利能力走弱</h3><div class="table-wrap" tabindex="0" role="region" aria-label="年度经营表现｜金额：万元；百分比不年化"><table class="stacked"><caption>年度经营表现｜金额：万元；百分比不年化</caption><thead><tr><th scope="col">指标</th><th scope="col">2023全年</th><th scope="col">2024全年</th><th scope="col">2025全年</th></tr></thead><tbody><tr><th scope="row">营业收入</th><td data-label="2023全年">35,221.90</td><td data-label="2024全年">40,860.44</td><td data-label="2025全年">42,884.67</td></tr><tr><th scope="row">归母净利润</th><td data-label="2023全年">8,008.21</td><td data-label="2024全年">8,033.11</td><td data-label="2025全年">4,600.88</td></tr><tr><th scope="row">扣非归母净利润</th><td data-label="2023全年">6,707.22</td><td data-label="2024全年">7,401.61</td><td data-label="2025全年">3,992.92</td></tr><tr><th scope="row">经营现金净流量</th><td data-label="2023全年">5,323.30</td><td data-label="2024全年">6,903.62</td><td data-label="2025全年">4,521.66</td></tr><tr><th scope="row">综合毛利率</th><td data-label="2023全年">35.68%</td><td data-label="2024全年">35.95%</td><td data-label="2025全年">29.04%</td></tr><tr><th scope="row">购建长期资产付现</th><td data-label="2023全年">7,132.67</td><td data-label="2024全年">17,188.52</td><td data-label="2025全年">25,776.93</td></tr></tbody></table></div><p class="fine table-note">2023—2025年收入数据及利润、现金流来自年度报告；毛利率按（收入−营业成本）/收入计算。2025年归母利润同比下降42.73%，经营现金净流量下降34.50%。2025年报由容诚出具标准无保留意见，覆盖范围与时点不延伸至2026年。<a class="source" href="#s1">[1]</a><a class="source" href="#s17">[17]</a></p></div>
+  <div class="panel"><h3>同期间：增收未能覆盖成本与费用</h3><div class="table-wrap" tabindex="0" role="region" aria-label="同期间比较｜金额：万元；2025与2026均为1—9月"><table class="stacked"><caption>同期间比较｜金额：万元；2025与2026均为1—9月</caption><thead><tr><th scope="col">指标</th><th scope="col">2025年前三季度</th><th scope="col">2026年前三季度</th></tr></thead><tbody><tr><th scope="row">营业收入</th><td data-label="2025年前三季度">29,226.45</td><td data-label="2026年前三季度">45,096.09</td></tr><tr><th scope="row">归母净利润</th><td data-label="2025年前三季度">4,507.43</td><td data-label="2026年前三季度" class="negative">-7,647.94</td></tr><tr><th scope="row">扣非归母净利润</th><td data-label="2025年前三季度">4,046.14</td><td data-label="2026年前三季度" class="negative">-7,828.80</td></tr><tr><th scope="row">经营现金净流量</th><td data-label="2025年前三季度">5,478.20</td><td data-label="2026年前三季度" class="negative">-7,634.46</td></tr><tr><th scope="row">综合毛利率</th><td data-label="2025年前三季度">30.63%</td><td data-label="2026年前三季度">2.34%</td></tr></tbody></table></div><p>2026年前三季度营业成本增长117.22%，快于收入增长；管理、研发和财务费用增加。综合毛利仅1,053.68万元，尚不足以覆盖期间费用。公司将部分变化归因于新项目爬坡、人员储备及利息等因素；应以分产品、分基地月度成本和良率验证，而非将全部亏损归于火灾。<a class="source" href="#s3">[3]</a></p></div>
+  <div class="panel"><h3>第三季度：账面亏损收窄，现金净流出扩大</h3><div class="table-wrap" tabindex="0" role="region" aria-label="2026单季观察｜金额：万元；Q2=半年报－一季报，Q3=三季报累计－半年报"><table class="stacked"><caption>2026单季观察｜金额：万元；Q2=半年报－一季报，Q3=三季报累计－半年报</caption><thead><tr><th scope="col">指标</th><th scope="col">2026第二季度</th><th scope="col">2026第三季度</th></tr></thead><tbody><tr><th scope="row">营业收入</th><td data-label="2026第二季度">13,675.82</td><td data-label="2026第三季度">20,182.89</td></tr><tr><th scope="row">归母净利润</th><td data-label="2026第二季度" class="negative">-5,405.61</td><td data-label="2026第三季度" class="negative">-677.14</td></tr><tr><th scope="row">扣非归母净利润</th><td data-label="2026第二季度" class="negative">-5,296.48</td><td data-label="2026第三季度" class="negative">-839.02</td></tr><tr><th scope="row">综合毛利率</th><td data-label="2026第二季度" class="negative">-23.50%</td><td data-label="2026第三季度">15.24%</td></tr><tr><th scope="row">经营现金净流量</th><td data-label="2026第二季度" class="negative">-1,449.25</td><td data-label="2026第三季度" class="negative">-4,229.62</td></tr></tbody></table></div><div class="callout"><strong>正反证据需同时保留。</strong>第三季度毛利率回升至15.24%，归母亏损较第二季度收窄87.47%；但经营现金净流出4,229.62万元，为第二季度的2.92倍。不能将“利润改善”写成“现金造血已恢复”。</div><p class="fine">季度差分使用同一合并口径；第三季度收入、归母及扣非与三季报直接列示核对一致。经营现金流为累计差分，存在收付时点和票据结算影响，仍需月度回款桥接。<a class="source" href="#s2">[2]</a><a class="source" href="#s3">[3]</a><a class="source" href="#s4">[4]</a></p></div>
+  <div class="two-col evidence-grid"><div class="panel"><p class="panel-label">回款与资产占用</p><h3>应收余额与收现要一起看</h3><p>应收账款、票据、应收款项融资和合同资产净额合计，半年末24,114.97万元、9月末33,630.17万元。Q3新增9,515.20万元中，应收账款增加6,281.92万元、应收款项融资增加2,906.01万元；三季度应收账款坏账计提418.25万元。<a class="source" href="#s2">[2]</a><a class="source" href="#s3">[3]</a><a class="source" href="#s15">[15]</a></p><p>前三季销售收现同比仅增5.49%，收入增54.30%；但Q3销售收现同比增44.16%。应收增长可能同时受到放量、发货及结算时点影响，不能直接认定拒付。H1一年以上应收增加32.79%，也不等同逾期增加。</p></div><div class="panel"><p class="panel-label">产品与盈利来源</p><h3>增长来自哪里，毛利损失在哪里</h3><p>2025收入增量98.04%来自模具；2026H1模具收入同比下降98.24%。同期镁件收入20,523.88万元、毛亏2,956.68万元、毛利率−14.41%；内销毛利率−16.87%、外销26.08%，不同产品和市场显著分化。<a class="source" href="#s1">[1]</a><a class="source" href="#s2">[2]</a></p><p>半年机器人收入340.60万元，仅占合并收入约1.37%；新能源车配套占主营63.65%。新业务已有商业化事实，但目前不足以证明偿债来源分散。模具验收有时点波动，Q3集团毛利也已改善，须用最新分产品数据确认恢复。</p></div></div>
+  <div class="two-col">
+    <div class="panel"><h3>税项缓冲了账面亏损</h3><p>前三季度税前亏损10,372.12万元，所得税收益2,724.18万元，净亏损因此收窄。9月末净递延所得税资产3,453.60万元，较年初增加2,768.50万元。<strong>该资产不是当期可用现金</strong>，须检验未来应税利润、可抵扣期限及预测依据。<a class="source" href="#s3">[3]</a></p><p class="fine">不能把净递延税资产增加额全部等同当期税收收益，二者还需附注桥接。</p></div>
+    <div class="panel"><h3>资产质量与会计估计需跟踪</h3><p>前三季度信用及资产减值合计损失2,967.23万元；其中存货跌价约2,016.20万元、在建工程减值439.19万元。须核查库存订单覆盖、可变现净值及工程减值充分性，不能在净亏损之外重复加计这些损失。<a class="source" href="#s15">[15]</a></p><p>2025年10月起模具、工装等会计估计变更，减少当期营业成本248.62万元。该税前影响需与受益年限及可比成本核对，不能直接视为同额税后利润增加。<a class="source" href="#s1">[1]</a></p></div>
+  </div>
+</section>
+
+<section id="liquidity">
+  <div class="section-head"><p class="section-kicker">04 / LIQUIDITY</p><h2>账面流动性，不能直接当作还贷现金。</h2><p>资金的用途限制、回流条件和债务到期时点，比单一总量更影响授信安全。</p></div>
+  <div class="panel"><h3>资产扩张与杠杆上升</h3><div class="table-wrap" tabindex="0" role="region" aria-label="资产负债观察｜金额：万元；比率按列示单位"><table class="stacked"><caption>资产负债观察｜金额：万元；比率按列示单位</caption><thead><tr><th scope="col">指标</th><th scope="col">2025年末</th><th scope="col">2026年9月末</th></tr></thead><tbody><tr><th scope="row">总资产</th><td data-label="2025年末">186,632.75</td><td data-label="2026年9月末">222,370.19</td></tr><tr><th scope="row">总负债</th><td data-label="2025年末">73,019.18</td><td data-label="2026年9月末">118,572.13</td></tr><tr><th scope="row">资产负债率</th><td data-label="2025年末">39.12%</td><td data-label="2026年9月末">53.32%</td></tr><tr><th scope="row">货币资金</th><td data-label="2025年末">21,304.04</td><td data-label="2026年9月末">19,927.87</td></tr><tr><th scope="row">交易性金融资产</th><td data-label="2025年末">45,528.49</td><td data-label="2026年9月末">8,063.25</td></tr><tr><th scope="row">流动负债</th><td data-label="2025年末">26,316.44</td><td data-label="2026年9月末">70,159.97</td></tr><tr><th scope="row">短期借款</th><td data-label="2025年末">2,001.29</td><td data-label="2026年9月末">17,844.19</td></tr><tr><th scope="row">应付票据</th><td data-label="2025年末">9,287.95</td><td data-label="2026年9月末">22,956.17</td></tr><tr><th scope="row">应付债券（账面）</th><td data-label="2025年末">42,874.48</td><td data-label="2026年9月末">44,129.24</td></tr><tr><th scope="row">流动比率（倍）</th><td data-label="2025年末">3.99</td><td data-label="2026年9月末">1.23</td></tr></tbody></table></div><p class="fine table-note">9月末流动资产86,158.62万元、流动负债70,159.97万元，净营运资本15,998.65万元。正营运资本不等于每个到期日都没有现金缺口。固定资产及在建工程合计占总资产约52.61%，账面资产不能替代可执行处置价值。<a class="source" href="#s3">[3]</a></p></div>
+  <div class="two-col">
+    <div class="panel"><h3>可自由偿债资金：目前无法确认</h3><p>9月末货币资金19,927.87万元、交易性金融资产8,063.25万元，合计27,991.12万元，对“短借＋应付票据”账面合计40,800.36万元的覆盖约0.69倍，且未扣用途约束。该合计只反映账面规模，不能全部计入一般债务偿付来源。<a class="source" href="#s3">[3]</a></p><p>半年末募集资金余额约25,193.74万元，其中理财本金19,000万元，具有承诺用途约束；另有境外账户及未终止确认票据等需穿透。<strong>不能把半年末限制金额机械扣到9月末，也不能把募集资金用途限制等同质押冻结。</strong><a class="source" href="#s2">[2]</a></p><p>11月现金管理授权中募集资金8000万元、自有资金2.5亿元，都是滚动上限，不是实际期末余额或新增现金。<a class="source" href="#s18">[18]</a></p></div>
+    <div class="panel"><h3>债务至少按两种口径列示</h3><p>9月末短期借款与应付债券账面值合计<strong>61,973.43万元</strong>；若另纳入应付票据，账面融资压力观察口径为<strong>84,929.60万元</strong>。票据是否计息、保证金、贴现追索及到期日均需逐笔核对，不能将该合计认定为完整带息债务。<a class="source" href="#s3">[3]</a></p><p>卓镁转债剩余票面44,992.15万元，高于账面摊余成本44,129.24万元；到期及回售偿付不能仅按账面值规划。正常到期日2031年11月6日，未转股部分按票面114%（含末期利息）到期赎回；回售等条款还须另作情景核验。<a class="source" href="#s19">[19]</a><a class="source" href="#s2">[2]</a></p><p class="fine">缺少完整折旧摊销、资本化利息、债务到期及可用资金资料，本报告不编造EBITDA倍数、DSCR或授信额度。</p></div>
+  </div>
+  <div class="panel"><h3>扩产消耗现金，不能把简化自由现金流当融资缺口</h3><div class="flow"><div>前三季经营现金流<strong class="negative">−7,634.46万元</strong><p>经营活动净流出</p></div><div>减：购建长期资产付现<strong>45,025.01万元</strong><p>现金资本开支</p></div><div>简化自由现金流<strong class="negative">−52,659.47万元</strong><p>采用本文明确的计算定义</p></div></div><p>这说明经营净现金未能覆盖资本开支，但资金实际安排还包括期初存量资金、理财赎回、借款及其他筹资。因此，−5.27亿元<strong>不是已证实的待融资缺口</strong>；是否存在缺口，需要13周现金预测和未来12—18个月的逐月资金计划。<a class="source" href="#s3">[3]</a></p></div>
+  <div class="two-col evidence-grid"><div class="panel"><p class="panel-label">实际支出与成本</p><h3>工资增长与利息资本化也影响判断</h3><p>前三季职工现金支出14,555.28万元，同比多7,239.62万元；采购付现亦增加，不能将现金转负全部解释为客户回款。H1经营性应付增加10,879.07万元，对经营现金形成缓冲，是否到期或展期需逐项核查，不能直接认定拖欠。<a class="source" href="#s2">[2]</a><a class="source" href="#s3">[3]</a></p><p>H1费用化利息352.65万元，加当期资本化利息522.79万元，已知合计875.44万元；资本化占59.72%。这是会计成本观察，非现金付息额，也不意味着资本化违规。</p></div><div class="panel"><p class="panel-label">资金所在地与法人</p><h3>美元现金不等于境外现金</h3><p>半年末境外存放货币资金210.04万元，占合并现金1.04%；美元现金折人民币9,608.56万元，不能全部视为境外账户。母公司半年对子公司追加投资21,263.51万元，需核现金产生主体、债务承担主体与调拨权限；该投资不能与合并资本开支再相加。<a class="source" href="#s2">[2]</a></p><p>9月其他流动资产7,435.88万元，增长主要涉及留抵税，回收依赖抵扣/退税条件。H1信托理财2,000万元还需核底层信用与赎回；当前没有其逾期证据。</p></div></div>
+  <div class="callout blue"><strong>12亿元授信申请，不等于12亿元可用资金。</strong>2027年度不超过12亿元综合授信申请已于12月9日获公司股东会通过。银行是否批准、是否承诺、可提款条件和实际提款余额仍需逐家核实；泰国额度是否占用同一总盘子也需去重。<a class="source" href="#s9">[9]</a><a class="source" href="#s10">[10]</a></div>
+</section>
+
+<section id="projects">
+  <div class="section-head"><p class="section-kicker">05 / GROUP & CAPITAL</p><h2>原有产能、新建项目与集团资金。</h2><p>按项目、主体和时点逐项建立台账。预算、投入、资产净值、注册资本、授信及担保额度分别列示，不直接求和。</p></div>
+  <div class="panel group-panel"><p class="panel-label">集团边界</p><h3>覆盖母公司及五家合并子公司</h3><p>半年报列奉化、源星镁贸易、两家新加坡主体及泰国，共五家子公司；母公司及北仑本部同样是重点。两家新加坡公司用于投资泰国；2025年新设源星镁贸易注册资本500万元，承担采购及进出口职能，须纳入信用证、代采、关联定价和资金往来核查。注册资本不是现金或债务上限。<a class="source" href="#s2">[2]</a><a class="source" href="#s6">[6]</a><a class="source" href="#s31">[31]</a></p><div class="callout"><strong>原有项目也要复盘：</strong>已结项的原IPO生产项目H1实现效益−2,436.30万元、未达预计效益；累计效益仍为正。应把效益口径与总账勾稽，分别验证原有产能与新产线；不能将其当作另一笔集团亏损加总。<a class="source" href="#s2">[2]</a></div></div>
+  <article class="panel project"><header><h3>泰国生产基地</h3><span class="badge watch">重点核验：实际融资与回收</span></header><dl><dt>投资安排</dt><dd>2026年3月披露投资上限由人民币1亿元提高至2.5亿元，资金来自自有或自筹；不是已投入金额。<a class="source" href="#s7">[7]</a></dd><dt>建设投入</dt><dd>半年末累计项目投入6,097.58万元；同期厂房设备在建账面5,829.34万元。两者口径不同，不能相加；列示61%进度与增额后的投资范围需要解释。<a class="source" href="#s2">[2]</a></dd><dt>最新单体</dt><dd>11月公告披露9月末资产11,553.00万元、负债1,815.57万元、净资产9,737.43万元；前三季净亏134.67万元，收入及银行贷款栏列“—”。数据未经审计，横杠不能扩展为截止12月没有经营、融资或潜在负债的证明。<a class="source" href="#s8">[8]</a></dd><dt>集团担保</dt><dd>11月23日董事会通过为不超过1亿元综合授信提供担保，授权期12个月，公告时担保协议尚未签署。3月已有同额授权，有效至2026年12月11日；两次授权的替代、续期或并行关系仍须按合同核对，不能直接相加为2亿元。<a class="source" href="#s24">[24]</a><a class="source" href="#s8">[8]</a></dd><dt>持股与权属</dt><dd>两家新加坡主体分别持泰国90%与10%。历史文件披露约38.1亩永久产权工业用地，募集说明书列示截至2025年6月的权属及他项权利情况；当前登记、抵押顺位和厂房归属仍需当地正式资料。<a class="source" href="#s7">[7]</a><a class="source" href="#s16">[16]</a><a class="source" href="#s23">[23]</a></dd></dl><div class="callout"><strong>贷前闭环：</strong>补齐增额备案及外汇出资链、当地注册与土地负担、银行函证、已签担保/借款、工程未付合同、实际量产回款和资金回流条件。3月公告“尚需办理”只证明当时状态，不能写成“至今未备案”。</div></article>
+  <article class="panel project"><header><h3>奉化一期 · 年产300万套项目</h3><span class="badge high">重点核验：爬坡、修复与现金</span></header><dl><dt>建设与资金</dt><dd>半年报列工程预算7亿元、累计实际项目投入42,686.51万元、进度61%；可转债及IPO超募资金为项目资金来源，不能再加一次形成投资额。<a class="source" href="#s2">[2]</a></dd><dt>经营表现</dt><dd>奉化子公司半年收入1,658.79万元、净亏3,831.92万元；这是子公司口径，不是一期项目独立损益，也不等于全部集团亏损。需分厂房、产线和产品核对贡献。<a class="source" href="#s2">[2]</a></dd><dt>火灾与办证</dt><dd>4月13日在建车间火灾；已列在建工程减值439.19万元，不能当作最终全部损失。半年报另列房屋建筑物3,929.78万元未办妥产权证、正在办理；与受损区域的对应关系及当前办证状态需核实。<a class="source" href="#s14">[14]</a><a class="source" href="#s2">[2]</a></dd></dl><p class="fine" style="margin-top:1rem">取得事故调查、保险定损/实际赔付、修复付款、消防与竣工验收，以及权证和独立估值后，再判断担保物可接受性。账面减值不是赔付金额。</p></article>
+  <div class="two-col project"><article class="panel"><h3>奉化二期 · 项目映射待确认</h3><p>2026年跟踪评级截至2025年末的项目表列预计投资3.10亿元；正文提及2026年1月以约0.11亿元竞得2025-040地块，该评级报告称二期当时已完成浙江投资备案。需与下述9月新项目按立项代码、土地、设备和产能映射。<a class="source" href="#s6">[6]</a></p><p class="fine">现有资料不能先认定两项目完全独立，也不能先认定重复投资；当前预算及剩余不可撤销承诺待企业对账。</p></article><article class="panel"><h3>9月新项目 · 2.8亿元预算</h3><p>轻量化精密结构件智能制造项目于9月披露总投资不超过2.8亿元。9月29日公告竞得2026-021地块、成交2992万元，该土地款已包含在项目预算内，不能重复加计。<a class="source" href="#s11">[11]</a><a class="source" href="#s12">[12]</a><a class="source" href="#s13">[13]</a></p><p class="fine">竞得土地不等于已有可抵押权证。后续出让合同、付款、权证、环评及开工条件、订单和新增融资安排须核验。</p></article></div>
+  <div class="panel"><h3>披露连续性：发现差异，尚不能认定违法遗漏</h3><p>2024年报对重要境外经营实体及本位币作说明，2025年报、2026半年报的相关说明项勾选“不适用”，但合并范围仍列这些境外主体，11月担保公告也补充了最新单体财务。应请财务负责人和审计师解释重要性判断、附注完整性及本位币是否变化。<a class="source" href="#s17">[17]</a><a class="source" href="#s1">[1]</a><a class="source" href="#s2">[2]</a><a class="source" href="#s8">[8]</a></p><p class="fine">本次未取得泰国DBD认证档案、当地土地/抵押登记或新加坡ACRA正式查询结果。公开入口访问受限不意味着企业未登记；未查到不等于不存在。未验证的传言及第三方地址差异，不作为公开指控。</p></div>
+</section>
+
+
+
+<section id="coverage"><div class="section-head"><p class="section-kicker">06 / COVERAGE & GAPS</p><h2>查了哪些，哪些仍不知道。</h2><p>12个核查领域覆盖企业整体。公开资料研究能识别问题与追问方向，不能证明所有风险均已穷尽，也不能替代银行函证和当地登记。</p></div><div class="panel"><div class="table-wrap" tabindex="0" role="region" aria-label="风险核查覆盖记录"><table class="stacked"><caption>公开证据覆盖与剩余尽调边界｜各项仍须按最新时点核验</caption><thead><tr><th scope="col">领域</th><th scope="col">已核公开证据</th><th scope="col">尚待独立闭环</th></tr></thead><tbody><tr><th scope="row">盈利与成本</th><td data-label="已核公开证据">年度、H1、Q3及分产品；原IPO项目效益；资本化利息。<a class="source" href="#s1">[1]</a><a class="source" href="#s2">[2]</a><a class="source" href="#s3">[3]</a></td><td data-label="尚待独立闭环">最新月度分产品/产线毛利、良率、人工及效益口径。</td></tr><tr><th scope="row">客户与回款</th><td data-label="已核公开证据">评级Q1客户表；四类应收净额、账龄、坏账及收现。<a class="source" href="#s2">[2]</a><a class="source" href="#s3">[3]</a><a class="source" href="#s6">[6]</a><a class="source" href="#s15">[15]</a></td><td data-label="尚待独立闭环">真实客户集团/车型、合同信用期、期后到账、争议与索赔。</td></tr><tr><th scope="row">供应链与年降</th><td data-label="已核公开证据">2025前五供应商占48.46%；公司披露部分产品年降，评级有调价机制。<a class="source" href="#s1">[1]</a><a class="source" href="#s2">[2]</a><a class="source" href="#s6">[6]</a></td><td data-label="尚待独立闭环">实际付款与原料传导时差、备选供应商；不假定全部合同统一年降3%。</td></tr><tr><th scope="row">存货与税项</th><td data-label="已核公开证据">计提—转销滚动表、合同款条件、留抵税与DTA。<a class="source" href="#s1">[1]</a><a class="source" href="#s2">[2]</a><a class="source" href="#s3">[3]</a><a class="source" href="#s15">[15]</a></td><td data-label="尚待独立闭环">单位可变现净值、在制订单、模具验收、纳税主体及抵扣期限。</td></tr><tr><th scope="row">流动性与融资</th><td data-label="已核公开证据">资金、理财、短借、票据、转债及授信申请分口径。<a class="source" href="#s2">[2]</a><a class="source" href="#s3">[3]</a><a class="source" href="#s8">[8]</a><a class="source" href="#s9">[9]</a><a class="source" href="#s18">[18]</a><a class="source" href="#s19">[19]</a></td><td data-label="尚待独立闭环">完整征信、函证、合同到期、保证金、已承诺未提款及自由资金。</td></tr><tr><th scope="row">全部资本项目</th><td data-label="已核公开证据">原IPO、研发中心、奉化一期/二期/新项目、泰国、母公司投资。<a class="source" href="#s1">[1]</a><a class="source" href="#s2">[2]</a><a class="source" href="#s6">[6]</a><a class="source" href="#s7">[7]</a><a class="source" href="#s11">[11]</a></td><td data-label="尚待独立闭环">立项代码/土地映射、剩余不可撤销承诺、订单与资金来源。</td></tr><tr><th scope="row">集团与境外资产</th><td data-label="已核公开证据">六法人范围、持股链、泰国单体、境外现金及披露连续性。<a class="source" href="#s1">[1]</a><a class="source" href="#s2">[2]</a><a class="source" href="#s7">[7]</a><a class="source" href="#s8">[8]</a><a class="source" href="#s31">[31]</a></td><td data-label="尚待独立闭环">当地ACRA/DBD正式档案、当前权属负担、单体债务与回流条件。</td></tr><tr><th scope="row">汇率、贸易与技术</th><td data-label="已核公开证据">H1汇兑实损、拟套保授权、Q1国别收入；研发与行业风险披露。<a class="source" href="#s1">[1]</a><a class="source" href="#s2">[2]</a><a class="source" href="#s6">[6]</a><a class="source" href="#s26">[26]</a></td><td data-label="尚待独立闭环">实际套保、当前HS/原产地税费、技术替代、专利状态及客户认证。</td></tr><tr><th scope="row">治理与股东</th><td data-label="已核公开证据">减持完成/计划与转债持有变动；审计/内控正向意见。<a class="source" href="#s1">[1]</a><a class="source" href="#s3">[3]</a><a class="source" href="#s27">[27]</a><a class="source" href="#s28">[28]</a><a class="source" href="#s29">[29]</a></td><td data-label="尚待独立闭环">股东外部融资、支持能力、最新持股质押及授权；不以减持推定违约。</td></tr><tr><th scope="row">关联方与资金占用</th><td data-label="已核公开证据">报告期披露无非经营性占用；H1专门汇总表；合并/关联名单存在对账差异。<a class="source" href="#s1">[1]</a><a class="source" href="#s2">[2]</a><a class="source" href="#s30">[30]</a><a class="source" href="#s32">[32]</a></td><td data-label="尚待独立闭环">最新关联实体与流水；财务负责人/审计师解释。历史实控人外汇借款状态只作补件线索。</td></tr><tr><th scope="row">司法、处罚与环保安全</th><td data-label="已核公开证据">公司相应报告期自披露无重大诉讼/处罚；定向官方域名检索；火灾公告。<a class="source" href="#s1">[1]</a><a class="source" href="#s2">[2]</a><a class="source" href="#s14">[14]</a></td><td data-label="尚待独立闭环">未完成原生数据库全量检索；需各法人司法执行、征信、律师函证、环保消防、保险和事故责任。</td></tr><tr><th scope="row">押品、担保与期后事项</th><td data-label="已核公开证据">未办证资产、历史泰国土地、新旧担保授权；期后官方公告目录。<a class="source" href="#s2">[2]</a><a class="source" href="#s8">[8]</a><a class="source" href="#s10">[10]</a><a class="source" href="#s16">[16]</a><a class="source" href="#s22">[22]</a><a class="source" href="#s24">[24]</a></td><td data-label="尚待独立闭环">当前登记/顺位、处置估值、已签担保与追索；公告安排不等同履行。</td></tr></tbody></table></div><details><summary>历史线索如何使用：实控人外汇借款与登记</summary><div class="detail-body"><p>2022年IPO招股书披露实控人历史外汇借款、出资登记及还款安排，同时披露律师/保荐人意见、当时未受相关处罚及发行人不代偿承诺。本轮未取得当前结清证明，故仅建议银行询证借款状态、合法还款来源及关联资金隔离。<strong>这不是截至2026年仍欠款、仍违法或上市公司应代偿的证据，不能与2026年减持建立未经证实的因果。</strong><a class="source" href="#s32">[32]</a></p></div></details><div class="callout blue"><strong>司法与合规结论：</strong>本轮未确认新增重大诉讼、处罚或资金占用事件；但尚未完成国内原生数据库、所有关联主体及境外登记的全面核验。公司自述与搜索未命中均不等于截至今日没有风险。</div></div></section>
+
+<section id="conditions">
+  <div class="section-head"><p class="section-kicker">07 / CREDIT CONDITIONS</p><h2>建议：先补证，再设计授信条件。</h2><p>以下为供银行进一步制定方案的研究建议，尚非已商定合同条款，也不提供授信金额、内部等级或审批承诺。</p></div>
+  <div class="steps"><div class="step"><h3>贷前：满足信息门槛</h3><ul><li>最新月度合并及母/子公司报表、银行函证、征信与全口径融资台账；新增应收及长账龄逐笔回款。</li><li>可用资金、未来13周最低现金、12—18个月债务到期与项目付款计划。</li><li>项目预算与资金来源映射、境外担保合同、权属及增额手续；股东外债/支持、关联资金及理财底层。</li></ul></div><div class="step"><h3>结构：匹配真实资金用途</h3><ul><li>流动资金与资本开支、境外项目需求分别核验，期限匹配现金回收。</li><li>采用可追踪支付和回款路径；提款与已核验里程碑、资本金和用途挂钩。</li><li>将新增担保、关联资金流出及重大资本开支纳入集团整体敞口审查。</li></ul></div><div class="step"><h3>贷后：设定可执行触发条件</h3><ul><li>跟踪月度毛利、回款、逾期、可用额度、项目超支及未付合同。</li><li>重大现金缺口、债务/承兑逾期、重大不实或资金挪用，应触发暂停新增或提款复审。</li><li>是否压降、加速到期或豁免，依最终合同和银行程序决定。</li></ul></div></div>
+  <div class="panel" style="margin-top:1rem"><h3>压力验证：看传导，不编造偿债倍数</h3><p>以核实后的月度现金预测为基准，测试以下情景，并输出最低可用现金、逐月缺口及有法律约束的补足来源：</p><ul><li><strong>回款延迟：</strong>主要客户账期延长30天，并纳入票据承兑/保证金到期。验证是否依赖未承诺额度滚续。</li><li><strong>爬坡延期：</strong>新产能投产延后6个月、良率恢复慢于计划，同时工程付款无法同步推迟。</li><li><strong>需求及成本冲击：</strong>最大客户需求下降20%，叠加产品年降、镁价、汇率或质量索赔的不利变化。</li></ul><p class="fine table-note">30天、6个月和20%均为待银行校准的假设，不是公司预测或行业标准。没有债务到期、可动用现金和合同资料，不能据此量化DSCR、授信额度或实际缺口。</p></div>
+  <div class="panel"><h3>贷前补充调查清单</h3><div class="table-wrap" tabindex="0" role="region" aria-label="贷前核查清单"><table class="stacked"><caption>高优先级材料应在真实审批前闭环；责任人由银行与企业落实</caption><thead><tr><th scope="col">事项</th><th scope="col">需要的证据</th><th scope="col">闭环标准</th></tr></thead><tbody>
+    <tr><th scope="row">第一还款来源</th><td data-label="需要的证据">最近月度经营、产能/良率、客户订单及银行回款</td><td data-label="闭环标准">订单、收入、应收和现金逐月可勾稽；恢复不依赖一次性收益</td></tr>
+    <tr><th scope="row">全口径融资</th><td data-label="需要的证据">征信、各银行回函、票据/保理/租赁及保证金、逐笔到期表</td><td data-label="闭环标准">申请、已批、承诺、可提款和已提款分别列示并去重</td></tr>
+    <tr><th scope="row">现金用途限制</th><td data-label="需要的证据">最新专户与理财明细、赎回条件、募集用途及境外现金</td><td data-label="闭环标准">逐账户确认可用性；不混用半年末与9月末数据</td></tr>
+    <tr><th scope="row">项目资金闭环</th><td data-label="需要的证据">一期/二期/新项目立项代码、地块、合同、预算、已付未付及资本金</td><td data-label="闭环标准">消除重叠，形成剩余承诺与未来月度支付计划</td></tr>
+    <tr><th scope="row">泰国实际敞口</th><td data-label="需要的证据">新旧授权关系、已签授信/担保、函证、单体报表、跨境往来</td><td data-label="闭环标准">额度、债务与保证责任可对应，确认真实融资和回流条件</td></tr>
+    <tr><th scope="row">权属与安全</th><td data-label="需要的证据">新近权证/负担登记、火灾定损/赔付、验收和独立估值</td><td data-label="闭环标准">可处分、顺位及处置价值明确；未办证资产不直接认作有效抵押</td></tr>
+    <tr><th scope="row">境外合规及附注</th><td data-label="需要的证据">增额备案、商务及银行外汇手续，当地登记，重要性及本位币解释</td><td data-label="闭环标准">资金链与实体链一致；差异有企业及审计师书面回应</td></tr>
+    <tr><th scope="row">治理及负面信息</th><td data-label="需要的证据">关联方清单、司法/执行、质押担保和授权签字文件</td><td data-label="闭环标准">检索与函证覆盖相关主体和截止日，残余未知被明确接受或限制</td></tr>
+  </tbody></table></div></div>
+</section>
+
+<section id="events">
+  <div class="section-head"><h2>财务期后：影响判断的新信息</h2><p>财务报表截至9月末；公告检索更新至12月12日。授权、实际履行与结算结果分别判断。</p></div>
+  <div class="panel"><ul><li><strong>10月：</strong>可转债转股价下修至45元；前三季减值与财报披露。下修并非债务豁免，仍须评估未转股本金及相关条款。<a class="source" href="#s21">[21]</a><a class="source" href="#s15">[15]</a></li><li><strong>11月：</strong>首次付息安排、现金管理授权、2027年度12亿元综合授信申请和泰国1亿元担保安排。公告安排不能替代银行批准、签约或结算证明。<a class="source" href="#s20">[20]</a><a class="source" href="#s18">[18]</a><a class="source" href="#s9">[9]</a><a class="source" href="#s8">[8]</a></li><li><strong>12月：</strong>签字注册会计师因工作调整更换，审计机构仍为容诚；12月9日股东会通过综合授信申请议案。不能推断审计意见分歧，也不能将内部授权视为银行已批。<a class="source" href="#s22">[22]</a><a class="source" href="#s10">[10]</a></li></ul><p class="fine table-note">巨潮公开接口按301398及2026-09-30—12-12筛选，两页共返回33个公告条目，与接口总数一致、末页无更多数据；已保存目录。核心财务、融资、担保及决议等进一步核查，程序性文件并非全部逐页精读。12月11日新增持续督导培训报告属于培训事项，非偿债或本报告鉴证。司法、境外登记及未公开事项不在该目录覆盖内；未命中负面不构成“不存在”的证明。<a class="source" href="#s25">[25]</a></p></div>
+</section>
+
+<section id="review">
+  <div class="section-head"><h2>复核记录与结论边界</h2><p>三类AI角色独立分工、交叉使用公开来源。独立性限于任务分工和推理视角，不是独立第三方鉴证。</p></div>
+  <div class="panel"><div class="review-list"><div class="review-item"><div><h3>财务核验</h3><p>复算年度/季度、应收占用、产品毛利、存货滚动、工资现金与资本化利息；核对数字、期间、公式及反证。</p></div><span class="badge">扩展版AI复核完成 · 保留补证项</span></div><div class="review-item"><div><h3>境外及项目披露</h3><p>扩至母公司和五家子公司、原IPO效益、新业务、外币/境外现金及套保；复核泰国担保、奉化项目和权属缺口。</p></div><span class="badge">扩展版AI复核完成 · 保留补证项</span></div><div class="review-item"><div><h3>银行信贷审查</h3><p>核对股东减持、关联披露差异、理财与历史外汇线索；收紧跨期间趋势、税项实现和公开措辞，保留银行资料门槛。</p></div><span class="badge">扩展版AI复核完成 · 保留补证项</span></div></div><details><summary>已纳入的复审修改与残余未知</summary><div class="detail-body"><ul><li>12月12日扩大研究范围：新增客户集中、应收占用、模具/镁件利润、存货准备滚动、原IPO效益、股东/理财及汇率执行，保留每项反证。</li><li>补入11月泰国最新单体及担保公告，不再采用“境外只有2025年数据”的旧表述。</li><li>确认12月9日股东会已通过申请议案，同时保留银行审批及提款未知。</li><li>同时呈现Q3减亏与经营现金净流出扩大，不把减亏当成现金拐点。</li><li>分开转债票面与账面、银行借款与票据、现金余额与用途约束，禁止重复相加。</li><li>扩展版第三轮复核后，收紧Q1客户集中、理财/税项实现与存货期末余额标题；补充12月12日官方目录，原PDF图像已验证合并范围与关联方名单差异。</li><li>奉化项目关系、当前境外权属/担保、增额手续、最新自由现金、完整债务到期及司法负面信息仍需外部补证。</li></ul></div></details><p class="fine">本报告没有真人会计师签审、银行审批人批准或境外律师签署。2025年审计、第三方评级、保荐核查或股东会律师见证各有其范围，均不等同于对本报告出具鉴证。</p></div>
+</section>
+
+<section id="sources"><div class="section-head"><h2>来源与计算方法</h2><p>优先使用公司定期报告和正式公告，辅以外部评级。原PDF页码以第1页起计；评级报告另区分印刷页与物理页。</p></div><div class="panel"><details open><summary>计算与使用说明</summary><div class="detail-body"><ul><li>金额底层采用十进制原始元值，展示万元保留两位；百分比/倍数按公式计算。四舍五入可能带来尾差。</li><li>毛利率＝（营业收入−营业成本）/营业收入；资产负债率＝负债总额/资产总额；流动比率＝流动资产/流动负债。</li><li>单季＝本期累计−上期累计，未年化；简化自由现金流＝经营活动现金净流量−购建长期资产现金支出，非公司承诺口径。</li><li>获授信与否、内部评级、额度、定价、押品折扣和合同阈值，须由银行在取得必要资料后决定。</li><li>本次公开检索有覆盖限制，无法证明所有主体、负债、担保、资产负担和后续事项均已穷尽。</li></ul></div></details><ol class="source-list"><li id="s1" value="1"><a href="https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-29/dc8d5584-a331-48d6-b6d6-ff2a9e7eb67a.PDF" target="_blank" rel="noopener noreferrer">2025年度报告</a><small>2026-04-29｜主要数据p7—8；审计p78；合并资产负债p82—84、利润p86—87、现金流p90；会计估计p60、146；境外p176—178。</small></li><li id="s2" value="2"><a href="https://static.cninfo.com.cn/finalpage/2026-08-29/1225526799.PDF" target="_blank" rel="noopener noreferrer">2026半年度报告</a><small>2026-08-29｜主要数据p7；产品/项目/募集资金p12、17—23；应收/存货p103—112；办证/资本化/税项p115—119；利息/汇兑p126—127；现金桥接p131；币种/集团p132—134；理财/关联方p138—140；母公司投资p145。未经审计。</small></li><li id="s3" value="3"><a href="https://static.cninfo.com.cn/finalpage/2026-10-30/1225639207.PDF" target="_blank" rel="noopener noreferrer">2026第三季度报告</a><small>2026-10-30｜主要数据p2—3；股东p4；合并财务报表p6—11。未经审计。</small></li><li id="s4" value="4"><a href="https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-29/6fdb9db4-f182-4ff2-8a95-3b07f6606125.PDF" target="_blank" rel="noopener noreferrer">2026第一季度报告</a><small>2026-04-29｜p2、7—10，用于季度差分及事故发生前的经营观察。未经审计。</small></li><li id="s5" value="5"><a href="https://static.cninfo.com.cn/finalpage/2026-09-08/1225552887.PDF" target="_blank" rel="noopener noreferrer">中证鹏元：半年亏损关注及评级维持公告</a><small>2026-09-08｜p1—2。主体A+、展望稳定、卓镁转债A+为该日第三方评级决定。</small></li><li id="s6" value="6"><a href="https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-06-26/70b7605c-d986-4982-a4ba-120590e00d1c.PDF" target="_blank" rel="noopener noreferrer">中证鹏元2026跟踪评级报告</a><small>2026-06-26｜PDF物理p10—11：客户及内外销；p12—13：产能和项目；p14—17：财务偿债。印刷页比PDF物理页少2页。受委托评级，仅引用来源，不构成本报告鉴证。</small></li><li id="s7" value="7"><a href="https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-03-31/98a0e299-a98f-44ad-8b9f-6044d593bd59.PDF" target="_blank" rel="noopener noreferrer">2026-006：泰国投资增额</a><small>2026-03-31｜p1—3：2.5亿元投资上限、持股链、当时备案审批安排。</small></li><li id="s8" value="8"><a href="https://static.cninfo.com.cn/finalpage/2026-11-24/1225683469.PDF" target="_blank" rel="noopener noreferrer">2026-062：为泰国孙公司提供担保</a><small>2026-11-24｜公司原公告p1—3：最新泰国单体、1亿元拟授信担保、公告时尚未签署协议。</small></li><li id="s9" value="9"><a href="https://static.cninfo.com.cn/finalpage/2026-11-24/1225683477.PDF" target="_blank" rel="noopener noreferrer">2026-061：2027年度综合授信申请</a><small>2026-11-24｜公司原公告p1—2，12亿元申请上限。</small></li><li id="s10" value="10"><a href="https://static.cninfo.com.cn/finalpage/2026-12-09/1225717098.PDF" target="_blank" rel="noopener noreferrer">2026-065：第二次临时股东会决议</a><small>2026-12-09｜原公告p4，议案3.00综合授信申请已获股东会通过；非银行授信批准。</small></li><li id="s11" value="11"><a href="https://static.cninfo.com.cn/finalpage/2026-09-16/1225567319.PDF" target="_blank" rel="noopener noreferrer">2026-041：奉化新项目投资</a><small>2026-09-16｜p1—4：总投资不超过2.8亿元及建设安排。</small></li><li id="s12" value="12"><a href="https://static.cninfo.com.cn/finalpage/2026-09-22/1225576201.PDF" target="_blank" rel="noopener noreferrer">2026-042：奉化项目建设协议</a><small>2026-09-22｜p1—4：建设协议、地块及资金来源。</small></li><li id="s13" value="13"><a href="https://static.cninfo.com.cn/finalpage/2026-09-29/1225586833.PDF" target="_blank" rel="noopener noreferrer">2026-045：奉化竞得土地进展</a><small>2026-09-29｜p1—2：2026-021地块、成交2992万元，已包含于项目预算。</small></li><li id="s14" value="14"><a href="https://static.cninfo.com.cn/finalpage/2026-04-14/1225103464.PDF" target="_blank" rel="noopener noreferrer">2026-007：奉化子公司火灾</a><small>2026-04-14｜p1：4月13日在建车间火灾。</small></li><li id="s15" value="15"><a href="https://static.cninfo.com.cn/finalpage/2026-10-30/1225639210.PDF" target="_blank" rel="noopener noreferrer">2026-055：前三季度减值公告</a><small>2026-10-30｜p1—2、5：信用及资产减值、存货与在建工程。</small></li><li id="s16" value="16"><a href="https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=11585722&amp;stockid=301398" target="_blank" rel="noopener noreferrer">可转债募集说明书</a><small>2025-11-05｜公司公告全文镜像，印刷1-1-115页泰国土地历史权属；本次未对整份原PDF逐页图像复核。</small></li><li id="s17" value="17"><a href="https://static.cninfo.com.cn/finalpage/2025-04-03/1222989962.PDF" target="_blank" rel="noopener noreferrer">2024年度报告</a><small>2025-04-03｜合并成本p82、现金流p85—86；p64、197—198历史境外主体、本位币及披露连续性。</small></li><li id="s18" value="18"><a href="https://static.cninfo.com.cn/finalpage/2026-11-24/1225683642.PDF" target="_blank" rel="noopener noreferrer">2026-060：现金管理授权</a><small>2026-11-24｜闲置募集资金8000万元、自有资金2.5亿元的滚动现金管理上限，不是余额。</small></li><li id="s19" value="19"><a href="https://static.cninfo.com.cn/finalpage/2026-10-08/1225596230.PDF" target="_blank" rel="noopener noreferrer">2026-046：第三季度转股情况</a><small>2026-10-08｜p1、3：9月末未转股票面余额44,992.15万元。</small></li><li id="s20" value="20"><a href="https://static.cninfo.com.cn/finalpage/2026-11-02/1225654222.PDF" target="_blank" rel="noopener noreferrer">2026-056：卓镁转债付息安排</a><small>2026-11-02｜p1—3：2026-11-09首次付息安排；不替代实际结算凭证。</small></li><li id="s21" value="21"><a href="https://static.cninfo.com.cn/finalpage/2026-10-28/1225638292.PDF" target="_blank" rel="noopener noreferrer">2026-052：转股价格向下修正</a><small>2026-10-28｜转股价调整至45元，10月29日起生效；不等同现金偿债。</small></li><li id="s22" value="22"><a href="https://static.cninfo.com.cn/finalpage/2026-12-02/1225702315.PDF" target="_blank" rel="noopener noreferrer">2026-064：更换签字注册会计师</a><small>2026-12-02｜公司原公告p1—2；审计机构未因此变更。</small></li><li id="s23" value="23"><a href="https://static.cninfo.com.cn/finalpage/2024-08-01/1220778691.PDF" target="_blank" rel="noopener noreferrer">2024-027：泰国土地购买协议</a><small>2024-08-01｜p1—2：历史土地购置及产权安排，不证明当前无负担。</small></li><li id="s24" value="24"><a href="https://static.cninfo.com.cn/finalpage/2026-03-31/1225066187.PDF" target="_blank" rel="noopener noreferrer">2026-004：早期泰国拟授信担保</a><small>2026-03-31｜p1—3：早期1亿元拟授信担保授权，有效至2026-12-11，公告时未签协议。</small></li><li id="s25" value="25"><a href="https://static.cninfo.com.cn/finalpage/2026-12-11/1225720042.PDF" target="_blank" rel="noopener noreferrer">国投证券：2026年度持续督导培训报告</a><small>2026-12-11｜培训在12月9日进行；此文件是培训情况报告，不是对本报告或公司偿债能力的鉴证。</small></li><li id="s26" value="26"><a href="https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-04-29/2d4291ef-68e5-4779-951d-c458a5cd2fd1.PDF" target="_blank" rel="noopener noreferrer">2026-016：拟开展外汇套期保值</a><small>2026-04-29｜p1—5：1.5亿元或等值外币的拟开展安排，不证明已签约或有效对冲。</small></li><li id="s27" value="27"><a href="https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12590828&amp;stockid=301398" target="_blank" rel="noopener noreferrer">2026-039：控股股东减持完成</a><small>2026-09-08｜公司公告正文镜像，章节一、二；普通股60.41%至58.91%，原PDF本轮未成功读取。</small></li><li id="s28" value="28"><a href="https://static.cninfo.com.cn/finalpage/2026-09-23/1225580411.PDF" target="_blank" rel="noopener noreferrer">2026-043：员工持股平台拟减持</a><small>2026-09-23｜p1—2：拟减持计划，不等同实际完成。</small></li><li id="s29" value="29"><a href="https://static.cninfo.com.cn/finalpage/2026-11-06/1225660898.PDF" target="_blank" rel="noopener noreferrer">2026-057：控股股东转债持有变动</a><small>2026-11-06｜51万张转债，债券持有比例与普通股持股比例分开。</small></li><li id="s30" value="30"><a href="https://static.cninfo.com.cn/finalpage/2026-08-29/1225526800.PDF" target="_blank" rel="noopener noreferrer">2026H1非经营性资金占用及关联往来汇总表</a><small>2026-08-29｜p1：对应报告期汇总，不证明12月全部关联资金已独立核验。</small></li><li id="s31" value="31"><a href="https://static.cninfo.com.cn/finalpage/2025-07-18/1224214862.PDF" target="_blank" rel="noopener noreferrer">2025-030：源星镁贸易注册完成</a><small>2025-07-18｜p1—2：新设采购/贸易主体，注册资本500万元不等同实缴或现金。</small></li><li id="s32" value="32"><a href="https://static.cninfo.com.cn/finalpage/2022-12-12/1215325452.PDF" target="_blank" rel="noopener noreferrer">2022年IPO招股说明书（历史事项）</a><small>2022-12-12｜物理p46—49：历史外汇借款、登记与解释；未对551页全文解析，不能据此认定当前债务或违法。</small></li></ol></div></section>
+</main>
+<footer><div class="wrap"><div class="footer-row"><strong>星源卓镁 · 企业整体授信风险分析</strong><span>公开资料研究版 / 2026.12.12</span></div><p>面向进一步尽调与内部评审的研究参考。本页面不代表公司、银行或任何监管机构立场，不提供授信承诺。公开链接可被转发；noindex仅表达不主动收录的意愿，不是访问权限控制。</p></div></footer>
+<script>const riskCards = [...document.querySelectorAll('.risk[data-category]')];
+const filters = [...document.querySelectorAll('[data-filter]')];
+const toolbar = document.querySelector('#risk-toolbar');
+const count = document.querySelector('#risk-count');
+function selectFilter(value) {
+  let shown = 0;
+  riskCards.forEach((card) => {
+    card.hidden = value !== 'all' && card.dataset.category !== value;
+    if (!card.hidden) shown++;
+  });
+  filters.forEach((button) => button.setAttribute('aria-pressed', String(button.dataset.filter === value)));
+  count.textContent = value === 'all' ? `显示全部${shown}项` : `显示${shown}项 / 共${riskCards.length}项`;
+}
+if (toolbar && riskCards.length) {
+  toolbar.hidden = false;
+  filters.forEach((button) => button.addEventListener('click', () => selectFilter(button.dataset.filter)));
+}
+
+let printState;
+window.addEventListener('beforeprint', () => {
+  printState = [...document.querySelectorAll('details')].map((item) => [item, item.open]);
+  printState.forEach(([item]) => { item.open = true; });
+});
+window.addEventListener('afterprint', () => {
+  printState?.forEach(([item, open]) => { item.open = open; });
+});
+document.querySelector('#print-report')?.addEventListener('click', () => window.print());
+
+const links = [...document.querySelectorAll('.sticky-nav a')];
+const sections = [...document.querySelectorAll('main section[id]')];
+const progress = document.querySelector('#reading-progress');
+const chapterGroups = { liquidity: 'financial', coverage: 'projects', events: 'conditions', review: 'conditions', sources: 'conditions' };
+let queued = false;
+function updateReading() {
+  queued = false;
+  const limit = Math.max(document.querySelector('.sticky-nav').getBoundingClientRect().height + 12,
+    parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) + 12);
+  let current = 'overview';
+  for (const section of sections) {
+    if (section.getBoundingClientRect().top <= limit) current = chapterGroups[section.id] || section.id;
+  }
+  links.forEach((link) => {
+    if (link.hash === '#' + current) link.setAttribute('aria-current', 'location');
+    else link.removeAttribute('aria-current');
+  });
+  const total = document.documentElement.scrollHeight - innerHeight;
+  progress.style.transform = `scaleX(${total > 0 ? Math.min(1, Math.max(0, scrollY / total)) : 1})`;
+}
+function scheduleReading() {
+  if (!queued) { queued = true; requestAnimationFrame(updateReading); }
+}
+addEventListener('scroll', scheduleReading, { passive: true });
+addEventListener('resize', scheduleReading);
+toolbar?.addEventListener('click', scheduleReading);
+document.addEventListener('toggle', scheduleReading, true);
+updateReading();
+</script></body></html>
